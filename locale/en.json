@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Config sync",
+    "description": "Preview: sync the current profile's cordis.patch.yml to your own WebDAV vault. This first version does not sync credentials, Skills, plugin data, or install plugins.",
+    "detail": "docs/DETAIL.md"
+  }
+}

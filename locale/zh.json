@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "配置同步",
+    "description": "预览版：将当前 profile 的 cordis.patch.yml 同步到你自己的 WebDAV 存储。首个版本暂不同步凭据、Skills、插件数据，也不安装插件。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
